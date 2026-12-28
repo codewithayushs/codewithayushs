@@ -1,11 +1,4 @@
-## 🐍 Contribution Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/codewithayushs/codewithayushs/output/snake-dark.svg">
-  <img alt="Contribution Snake"
-    src="https://raw.githubusercontent.com/codewithayushs/codewithayushs/output/snake.svg">
-</picture>
 <h1 align="center">Hi 👋, I'm Ayush Shenwar</h1>
 
 <h3 align="center">
@@ -43,3 +36,16 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 ### Developer Tools
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,arduino,platformio&theme=dark"/>
+
+
+
+
+
+## 🐍 Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/codewithayushs/codewithayushs/output/snake-dark.svg">
+  <img alt="Contribution Snake"
+    src="https://raw.githubusercontent.com/codewithayushs/codewithayushs/output/snake.svg">
+</picture>
