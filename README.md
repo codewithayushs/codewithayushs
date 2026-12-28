@@ -15,6 +15,8 @@ Software Development | AI/ML | Embedded Systems
 <img align="right" alt="Coding" width="280"
 src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
+
+
 ## 👨‍💻 About Me
 
 - 🎓 Electronics and Computer Science Engineering student
