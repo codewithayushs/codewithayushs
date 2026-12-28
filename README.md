@@ -1,22 +1,19 @@
-
 <h1 align="center">Hi 👋, I'm Ayush Shenwar</h1>
 
 <h3 align="center">
 Software Development | AI/ML | Embedded Systems
 </h3>
 
-<img align="right" alt="Coding" width="280"
-src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
-
-
 ## 👨‍💻 About Me
 
-- 🎓 Electronics and Computer Science Engineering student
-- 🔭 Working on VoiceID 2.0 and DeltaRTL
-- 🌱 Learning DSA, Java and full-stack development
-- 🤖 Interested in AI, Speech AI and software automation
-- 💡 Exploring hardware and software integration
+<img align="right" alt="Coding" width="240"
+src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+- 🎓 Final-year Electronics and Computer Science Engineering student.
+- 🔭 Working on VoiceID 2.0 and DeltaRTL.
+- 🌱 Learning DSA, Java and full-stack development.
+- 🤖 Interested in AI, Speech AI and software automation.
+- 💡 Exploring hardware and software integration.
 
 <br clear="both"/>
 
